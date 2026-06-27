@@ -1,0 +1,7 @@
+interface:
+  display_name: "Pocket Empire Router"
+  short_description: "Route Pocket Empire work to the right project skill."
+  default_prompt: "Use $pocket-empire-router to choose the right Pocket Empire workflow and repository boundary."
+policy:
+  allow_implicit_invocation: true
+

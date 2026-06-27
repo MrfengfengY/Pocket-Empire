@@ -1,0 +1,9 @@
+local/*.local.toml
+local/*.secrets.*
+workspaces/
+logs/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+

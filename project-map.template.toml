@@ -1,0 +1,19 @@
+[projects.houdini]
+name = "HoudiniTools"
+kind = "houdini-art-pcg"
+local_path = "F:/Art/HoudiniTools"
+workspace_link = "F:/Art/Pocket Empire/workspaces/HoudiniTools"
+notes = "Houdini HDA, terrain, river, tile-region, art assets, PCG tools, and Unity exchange data."
+
+[projects.unity]
+name = "2.5D_Scene"
+kind = "unity-game"
+local_path = "F:/unity/2.5D_Scene"
+workspace_link = "F:/Art/Pocket Empire/workspaces/UnityScene"
+unity_version = "2022.3.14f1c1"
+notes = "Unity 2.5D scene project using URP 14 and the team Git remote."
+
+[workflow]
+skills_root = "F:/Art/Pocket Empire/.agents/skills"
+private_repo = "F:/Art/Pocket Empire"
+
