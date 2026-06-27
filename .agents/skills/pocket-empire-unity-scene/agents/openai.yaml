@@ -1,7 +1,6 @@
 interface:
   display_name: "Pocket Empire Unity Scene"
-  short_description: "Unity 2.5D project coding and validation workflow."
-  default_prompt: "Use $pocket-empire-unity-scene to work on the Pocket Empire Unity project safely."
+  short_description: "Unity 2.5D 工程编码、导入与验证工作流。"
+  default_prompt: "使用 $pocket-empire-unity-scene 安全处理 Pocket Empire 的 Unity 工程任务。"
 policy:
   allow_implicit_invocation: true
-

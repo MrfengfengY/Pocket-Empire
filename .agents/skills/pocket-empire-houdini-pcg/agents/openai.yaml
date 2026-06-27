@@ -1,7 +1,6 @@
 interface:
   display_name: "Pocket Empire Houdini PCG"
-  short_description: "Houdini HDA, PCG, and Unity handoff workflow."
-  default_prompt: "Use $pocket-empire-houdini-pcg to inspect or modify Pocket Empire HoudiniTools PCG content."
+  short_description: "Houdini HDA、PCG 与 Unity 交付工作流。"
+  default_prompt: "使用 $pocket-empire-houdini-pcg 检查或修改 Pocket Empire 的 HoudiniTools PCG 内容。"
 policy:
   allow_implicit_invocation: true
-

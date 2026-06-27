@@ -1,7 +1,6 @@
 interface:
   display_name: "Pocket Empire Git Sync"
-  short_description: "Keep private workflow and team repos separated."
-  default_prompt: "Use $pocket-empire-git-sync to sync Pocket Empire repositories without leaking private workflow files."
+  short_description: "隔离私有工作流与团队仓库，并管理同步。"
+  default_prompt: "使用 $pocket-empire-git-sync 同步 Pocket Empire 仓库，同时避免暴露私有工作流文件。"
 policy:
   allow_implicit_invocation: true
-

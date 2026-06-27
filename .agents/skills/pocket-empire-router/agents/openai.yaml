@@ -1,7 +1,6 @@
 interface:
   display_name: "Pocket Empire Router"
-  short_description: "Route Pocket Empire work to the right project skill."
-  default_prompt: "Use $pocket-empire-router to choose the right Pocket Empire workflow and repository boundary."
+  short_description: "在 Houdini、Unity 和 Git 工作流之间分配任务。"
+  default_prompt: "使用 $pocket-empire-router 判断当前任务应该走哪个 Pocket Empire 工作流，并保护仓库边界。"
 policy:
   allow_implicit_invocation: true
-
