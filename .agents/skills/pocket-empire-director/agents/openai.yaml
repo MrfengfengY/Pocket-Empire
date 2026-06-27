@@ -1,0 +1,7 @@
+interface:
+  display_name: "Pocket Empire Director"
+  short_description: "把想法推进为方案、任务、执行、验收与汇报。"
+  default_prompt: "使用 $pocket-empire-director 和我讨论 Pocket Empire 需求，并把方案编排成可执行工作流。"
+policy:
+  allow_implicit_invocation: true
+
